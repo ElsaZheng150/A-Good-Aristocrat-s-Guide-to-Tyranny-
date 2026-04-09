@@ -41,8 +41,8 @@ Dispose of your enemies
 Technology
 Platforms: PC for now
 2D/3D: 2D
-Game Engine: Godot
-Language: C++
+Game Engine: Unity 2D
+Language: C#
 
 Objectives and Progression
 How does the player move through the game?
